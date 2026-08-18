@@ -1,6 +1,8 @@
 ### 👋 Hi, I'm Diego
 
-- 🎯 Data-driven marketing data science with 6+ years of experience
+🔗 **[View my portfolio → diego-data-viz.github.io](https://diego-data-viz.github.io)**
+
+- 🎯 Data-driven marketing data science with 7+ years of experience
 - 📊 Built campaigns & dashboards for LinkedIn, PlayStation, MotorTrend
 - 🧠 Interests: A/B testing, lifecycle marketing, causal inference
 
